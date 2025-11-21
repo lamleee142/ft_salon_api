@@ -1,0 +1,19 @@
+services:
+    booking-content.api.dev:
+        container_name: booking-content.api.dev
+        image: harbor.lab.riviu.com.vn/eggstech/booking-content.api:dev
+        restart: unless-stopped
+        environment:
+            - ASPNETCORE_ENVIRONMENT=Production
+        volumes:
+            - ../Src/Domain/Appsettings/appsettings.Production.json:/app/Appsettings/appsettings.Production.json
+        labels:
+            - "traefik.enable=true"
+            - "traefik.http.routers.booking-content-api-dev.rule=Host(`api.booking.content.dev.app.riviu.com.vn`)"
+            - "traefik.http.routers.booking-content-api-dev.entrypoints=websecure"
+            - "traefik.http.routers.booking-content-api-dev.tls.certresolver=myresolver"
+
+networks:
+  default:
+    name: app
+    external: true

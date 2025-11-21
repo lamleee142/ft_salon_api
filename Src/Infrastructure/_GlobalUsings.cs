@@ -1,0 +1,13 @@
+﻿global using System.ComponentModel;
+global using System.Reflection;
+global using System.Text.Json;
+global using Core.Domain.Constants;
+global using Core.Domain.DataContext;
+global using Core.Domain.Entities;
+global using Microsoft.EntityFrameworkCore;
+global using Microsoft.EntityFrameworkCore.Design;
+global using Microsoft.EntityFrameworkCore.Infrastructure;
+global using Microsoft.Extensions.Configuration;
+global using Microsoft.Extensions.Logging;
+global using TripleSix.Core.DataContext;
+global using TripleSix.Core.Helpers;

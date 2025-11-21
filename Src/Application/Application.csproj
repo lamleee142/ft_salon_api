@@ -1,0 +1,128 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+	<PropertyGroup>
+		<RootNamespace>Core.Application</RootNamespace>
+		<AssemblyName>Core.Application</AssemblyName>
+
+		<TargetFramework>net7.0</TargetFramework>
+		<ImplicitUsings>enable</ImplicitUsings>
+		<Nullable>enable</Nullable>
+	</PropertyGroup>
+
+	<ItemGroup>
+	  <Compile Remove="Services\ImportHistoryService.cs" />
+	  <Compile Remove="Services\InboundDeliveryItemService.cs" />
+	  <Compile Remove="Services\InboundDeliveryService.cs" />
+	  <Compile Remove="Services\InboundDeliveryStockItemService.cs" />
+	  <Compile Remove="Services\IPromotionCampaignService.cs" />
+	  <Compile Remove="Services\LedgerPeriodService.cs" />
+	  <Compile Remove="Services\LedgerService.cs" />
+	  <Compile Remove="Services\LedgerTransactionService.cs" />
+	  <Compile Remove="Services\ObjectStateLogService.cs" />
+	  <Compile Remove="Services\ObjectVersionDataService.cs" />
+	  <Compile Remove="Services\OutboundDeliveryItemService.cs" />
+	  <Compile Remove="Services\OutboundDeliveryService.cs" />
+	  <Compile Remove="Services\OutboundDeliveryStockItem.cs" />
+	  <Compile Remove="Services\PaymentMethodService.cs" />
+	  <Compile Remove="Services\PaymentOrderService.cs" />
+	  <Compile Remove="Services\PaymentRefOrderService.cs" />
+	  <Compile Remove="Services\PaymentService.cs" />
+	  <Compile Remove="Services\PaymentSheetApplyStaffService.cs" />
+	  <Compile Remove="Services\PaymentSheetItemService.cs" />
+	  <Compile Remove="Services\PaymentSheetService.cs" />
+	  <Compile Remove="Services\PaymentTypeService.cs" />
+	  <Compile Remove="Services\PayrollAllowanceService.cs" />
+	  <Compile Remove="Services\PayrollDeductionService.cs" />
+	  <Compile Remove="Services\PositionService.cs" />
+	  <Compile Remove="Services\PosSessionService.cs" />
+	  <Compile Remove="Services\PosSessionStaffService.cs" />
+	  <Compile Remove="Services\PreOrderItemService.cs" />
+	  <Compile Remove="Services\PreOrderPrintLogService.cs" />
+	  <Compile Remove="Services\PreOrderPromotionCampaignGiftProductItemService.cs" />
+	  <Compile Remove="Services\PreOrderPromotionCampaignGiftVoucherItemService.cs" />
+	  <Compile Remove="Services\PreOrderPromotionCampaignItemService.cs" />
+	  <Compile Remove="Services\PreOrderPromotionCampaignProductDiscountItemService.cs" />
+	  <Compile Remove="Services\PreOrderPromotionCampaignProductItemService.cs" />
+	  <Compile Remove="Services\PreOrderService.cs" />
+	  <Compile Remove="Services\PreOrderStockItemService.cs" />
+	  <Compile Remove="Services\PrintService.cs" />
+	  <Compile Remove="Services\ProductImportHandler.cs" />
+	  <Compile Remove="Services\ProductSaleApplyService.cs" />
+	  <Compile Remove="Services\PromotionCampaignApplyScopeCustomerService.cs" />
+	  <Compile Remove="Services\PromotionCampaignApplyScopeSiteService.cs" />
+	  <Compile Remove="Services\PromotionCampaignApplyScopeStaffService.cs" />
+	  <Compile Remove="Services\PromotionCampaignCustomerPreOrderService.cs" />
+	  <Compile Remove="Services\PromotionCampaignCustomerSaleOrderService.cs" />
+	  <Compile Remove="Services\PromotionCampaignGiftProductCategoryItemService.cs" />
+	  <Compile Remove="Services\PromotionCampaignGiftProductItemService.cs" />
+	  <Compile Remove="Services\PromotionCampaignItemService.cs" />
+	  <Compile Remove="Services\PromotionCampaignItemVoucherCampaignService.cs" />
+	  <Compile Remove="Services\PromotionCampaignPreOrderService.cs" />
+	  <Compile Remove="Services\PromotionCampaignProductCategoryDiscountItemService.cs" />
+	  <Compile Remove="Services\PromotionCampaignProductCategoryItemService.cs" />
+	  <Compile Remove="Services\PromotionCampaignProductDiscountItemService.cs" />
+	  <Compile Remove="Services\PromotionCampaignProductItemService.cs" />
+	  <Compile Remove="Services\PromotionCampaignSaleOrderService.cs" />
+	  <Compile Remove="Services\PromotionCampaignService.cs" />
+	  <Compile Remove="Services\PromotionCampaignService.PreOrder.cs" />
+	  <Compile Remove="Services\PromotionCampaignService.SaleOrder.cs" />
+	  <Compile Remove="Services\PuchaseOrderItemService.cs" />
+	  <Compile Remove="Services\PurchaseOrderService.cs" />
+	  <Compile Remove="Services\PurchaseOrderStockItemService.cs" />
+	  <Compile Remove="Services\ReportService.cs" />
+	  <Compile Remove="Services\ReportService.ManagerPos.cs" />
+	  <Compile Remove="Services\ReturnSaleOrderItemService.cs" />
+	  <Compile Remove="Services\ReturnSaleOrderPrintLogService.cs" />
+	  <Compile Remove="Services\ReturnSaleOrderService.cs" />
+	  <Compile Remove="Services\ReturnSaleOrderStockItemService.cs" />
+	  <Compile Remove="Services\SalarySampleService.cs" />
+	  <Compile Remove="Services\SaleChannelService.cs" />
+	  <Compile Remove="Services\SaleOrderCouponService.cs" />
+	  <Compile Remove="Services\SaleOrderEyePrescriptionService.cs" />
+	  <Compile Remove="Services\SaleOrderItemEyePrescriptionService.cs" />
+	  <Compile Remove="Services\SaleOrderItemService.cs" />
+	  <Compile Remove="Services\SaleOrderPrintLogService.cs" />
+	  <Compile Remove="Services\SaleOrderPromotionCampaignGiftProductItemService.cs" />
+	  <Compile Remove="Services\SaleOrderPromotionCampaignGiftVoucherItemService.cs" />
+	  <Compile Remove="Services\SaleOrderPromotionCampaignItemService.cs" />
+	  <Compile Remove="Services\SaleOrderPromotionCampaignProductDiscountItemService.cs" />
+	  <Compile Remove="Services\SaleOrderPromotionCampaignProductItemService.cs" />
+	  <Compile Remove="Services\SaleOrderService.cs" />
+	  <Compile Remove="Services\SaleOrderStockItemService.cs" />
+	  <Compile Remove="Services\SiteCheckSettingService.cs" />
+	  <Compile Remove="Services\SiteGroupService.cs" />
+	  <Compile Remove="Services\StaffCheckItemService.cs" />
+	  <Compile Remove="Services\StaffCheckRequestService.cs" />
+	  <Compile Remove="Services\StaffCheckService.cs" />
+	  <Compile Remove="Services\StaffVerificationService.cs" />
+	  <Compile Remove="Services\StockDamageItemService.cs" />
+	</ItemGroup>
+
+	<ItemGroup>
+		<None Include="..\..\.editorconfig" Link=".editorconfig" />
+	</ItemGroup>
+
+	<ItemGroup>
+		<PackageReference Include="Fody" Version="6.8.0">
+			<PrivateAssets>all</PrivateAssets>
+			<IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+		</PackageReference>
+		<PackageReference Include="Otp.NET" Version="1.4.0" />
+		<PackageReference Include="PropertyChanged.Fody" Version="4.1.0" PrivateAssets="All" />
+		<PackageReference Include="QRCoder" Version="1.6.0" />
+	</ItemGroup>
+
+	<ItemGroup>
+		<ProjectReference Include="..\Domain\Domain.csproj" />
+	</ItemGroup>
+
+	<ItemGroup>
+	  <Folder Include="Dto\Apps\" />
+	  <Folder Include="Dto\Headers\" />
+	  <Folder Include="Dto\Commons\" />
+	  <Folder Include="Services\Admins\" />
+	  <Folder Include="Services\Apps\" />
+	  <Folder Include="Services\Commons\" />
+	</ItemGroup>
+
+</Project>

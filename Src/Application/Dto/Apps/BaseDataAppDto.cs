@@ -1,0 +1,14 @@
+﻿namespace Core.Application.Dto.Apps
+{
+    public abstract class BaseDataAppDto : BaseDto
+    {
+        [DisplayName("Id định danh")]
+        public Guid Id { get; set; }
+
+        [DisplayName("Thời gian khởi tạo")]
+        public DateTime? CreateAt { get; set; }
+
+        [DisplayName("Thời gian chỉnh sửa cuối")]
+        public DateTime? UpdateAt { get; set; }
+    }
+}

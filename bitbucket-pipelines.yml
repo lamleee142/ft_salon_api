@@ -1,0 +1,57 @@
+pipelines:
+    branches:
+        development:
+            - stage:
+                name: 'Deploy'
+                deployment: development
+                steps:
+                    - step:
+                        name: 'Docker Up'
+                        runs-on: 
+                            - self.hosted
+                            - linux.shell
+                            - dev
+                        script:
+                            - export DOCKER_HOST=""
+                            - docker compose -f docker-compose.development.yml up -d --build
+                    - step:
+                        name: 'Cleanup'
+                        runs-on: 
+                            - self.hosted
+                            - linux.shell
+                            - dev
+                        script:
+                            - export DOCKER_HOST=""
+                            - docker container prune -f || true
+                            - docker network prune -f || true
+                            - docker volume prune -f || true
+                            - docker image prune -f || true
+                            - docker system prune -f || true
+
+        production:
+            - stage:
+                name: 'Deploy'
+                deployment: production
+                steps:
+                    - step:
+                        name: 'Docker Up'
+                        runs-on: 
+                            - self.hosted
+                            - linux.shell
+                            - app
+                        script:
+                            - export DOCKER_HOST=""
+                            - docker-compose -f docker-compose.production.yml up -d --build
+                    - step:
+                        name: 'Cleanup'
+                        runs-on: 
+                            - self.hosted
+                            - linux.shell
+                            - app
+                        script:
+                            - export DOCKER_HOST=""
+                            - docker container prune -f || true
+                            - docker network prune -f || true
+                            - docker volume prune -f || true
+                            - docker image prune -f || true
+                            - docker system prune -f || true

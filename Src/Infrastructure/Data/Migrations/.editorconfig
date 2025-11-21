@@ -1,0 +1,3 @@
+[*.cs]
+# Disable all warnings in Migrations folder
+dotnet_diagnostic.severity = none
