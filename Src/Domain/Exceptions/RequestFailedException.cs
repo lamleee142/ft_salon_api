@@ -7,7 +7,7 @@
         {
         }
 
-        public RequestFailedException(string message, int httpCodeStatus)
+        public RequestFailedException(string message, int httpCodeStatus = 500)
             : base(message, httpCodeStatus)
         {
         }
