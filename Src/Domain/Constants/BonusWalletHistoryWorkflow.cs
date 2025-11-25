@@ -1,6 +1,4 @@
-﻿
-
-namespace Core.Domain.Constants
+﻿namespace Core.Domain.Constants
 {
     public enum BonusWalletHistoryWorkflow
     {

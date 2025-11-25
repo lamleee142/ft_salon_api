@@ -15,6 +15,10 @@ namespace Core.Domain.Identity
 
         public string? RoleCode { get; set; }
 
+        public Guid? CustomerId { get; set; }
+
+        public Guid? StaffId { get; set; }
+
         public bool HasAnyScope(params string[] scopes)
         {
             if (scopes.IsNullOrEmpty()) return true;
@@ -28,6 +32,18 @@ namespace Core.Domain.Identity
             Name = claims.FindFirstValue(nameof(Name).ToCamelCase())!;
             AvatarLink = claims.FindFirstValue(nameof(AvatarLink).ToCamelCase());
             RoleCode = claims.FindFirstValue(nameof(RoleCode).ToCamelCase());
+
+            var customerIdValue = claims.FindFirstValue("customerId");
+            if (Guid.TryParse(customerIdValue, out var customerId))
+            {
+                CustomerId = customerId;
+            }
+
+            var staffIdValue = claims.FindFirstValue("staffId");
+            if (Guid.TryParse(staffIdValue, out var staffId))
+            {
+                StaffId = staffId;
+            }
         }
     }
 }

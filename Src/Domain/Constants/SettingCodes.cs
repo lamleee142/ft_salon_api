@@ -46,9 +46,37 @@
         [DefaultValue("0")]
         SITE_CODE,
 
+        [Description("Mã hiện tại chi nhánh salon")]
+        [DefaultValue("0")]
+        BRANCH_CODE,
+
         [Description("Mã hiện tại nhân viên")]
         [DefaultValue("0")]
         STAFF_CODE,
+
+        [Description("Mã hiện tại dịch vụ")]
+        [DefaultValue("0")]
+        SERVICE_CATALOG_CODE,
+
+        [Description("Mã hiện tại ca làm việc")]
+        [DefaultValue("0")]
+        SHIFT_CODE,
+
+        [Description("Mã hiện tại đặt lịch")]
+        [DefaultValue("0")]
+        BOOKING_CODE,
+
+        [Description("Mã hiện tại thanh toán")]
+        [DefaultValue("0")]
+        PAYMENT_CODE,
+
+        [Description("Mã hiện tại hạng thành viên")]
+        [DefaultValue("0")]
+        LOYALTY_TIER_CODE,
+
+        [Description("Mã hiện tại giao dịch nạp tiền")]
+        [DefaultValue("0")]
+        PREPAID_TRANSACTION_CODE,
 
         //[Description("Mã hiện tại vị trí")]
         //[DefaultValue("0")]

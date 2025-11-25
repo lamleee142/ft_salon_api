@@ -87,6 +87,5 @@ namespace Core.Domain.Types.MPos.Webhook
 
         [JsonPropertyName("invoiceNo")]
         public string InvoiceNo { get; set; }
-
     }
 }
